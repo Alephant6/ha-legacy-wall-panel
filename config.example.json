@@ -1,0 +1,55 @@
+{
+  "title": "Home",
+  "language": "en",
+  "clock_24h": false,
+  "refresh_seconds": 5,
+  "night_dim": { "from": 23, "to": 7 },
+  "weather": "weather.home",
+  "people": [
+    { "entity": "person.alex", "name": "Alex" },
+    { "entity": "person.sam", "name": "Sam" }
+  ],
+  "lock": { "entity": "lock.front_door", "name": "Front door" },
+  "tiles": [
+    { "entity": "light.office", "name": "Office light", "big": true },
+    { "entity": "light.living_room", "name": "Living room" },
+    { "entity": "light.bedroom", "name": "Bedroom" },
+    { "entity": "media_player.tv", "name": "TV", "settle_seconds": 180 },
+    { "entity": "scene.movie_night", "name": "Movie night", "confirm": true }
+  ],
+  "rooms": [
+    {
+      "name": "Office",
+      "temperature": "sensor.office_temperature",
+      "humidity": "sensor.office_humidity",
+      "presence": "binary_sensor.office_occupancy",
+      "tiles": [
+        { "entity": "light.office", "name": "Light" },
+        { "entity": "switch.office_heater", "name": "Heater", "read_only": true }
+      ]
+    },
+    {
+      "name": "Living room",
+      "temperature": "sensor.living_room_temperature",
+      "humidity": "sensor.living_room_humidity",
+      "tiles": [
+        { "entity": "light.living_room", "name": "Light" },
+        { "entity": "media_player.tv", "name": "TV" },
+        { "entity": "fan.living_room", "name": "Fan" }
+      ]
+    },
+    {
+      "name": "Bedroom",
+      "temperature": "sensor.bedroom_temperature",
+      "tiles": [
+        { "entity": "light.bedroom", "name": "Light" },
+        { "entity": "climate.bedroom", "name": "Air conditioner" }
+      ]
+    }
+  ],
+  "guard": {
+    "limits": [[20, 60], [100, 600]],
+    "pause_minutes": 15,
+    "run_cooldown_seconds": 10
+  }
+}

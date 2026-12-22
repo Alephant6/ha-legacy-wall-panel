@@ -1,0 +1,13 @@
+services:
+  legacy-panel:
+    build: .
+    container_name: legacy-panel
+    restart: unless-stopped
+    ports:
+      - "8098:8098"
+    env_file: .env
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - guard:/data
+volumes:
+  guard:

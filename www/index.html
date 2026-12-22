@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<title>Home</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="when"><div class="clock" id="clock"></div><div class="date" id="date"></div></div>
+    <div class="card wx" id="weather"></div>
+    <div class="card who" id="who"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="more" id="more" hidden></div>
+  <div class="bar">
+    <button type="button" class="btn" id="morebtn"></button>
+    <button type="button" class="btn warn" id="lockbtn" hidden></button>
+    <div class="status" id="status" role="status"></div>
+  </div>
+</div>
+<div class="dim" id="dim" hidden></div>
+<script src="panel.js"></script>
+</body>
+</html>
